@@ -1,6 +1,6 @@
 # Test Traceability Matrix
 
-**Project:** TaskForge — Student Automation Assistant  
+**Project:** TaskForge   Student Automation Assistant  
 **Author:** Ritchie Jara  
 **Version:** 1.0  
 **Date:** April 28, 2026
@@ -33,7 +33,7 @@ This document maps each requirement from the Software Requirements Specification
 |---|---|---|
 | TC-01 | Homepage loads, correct title and heading | FR-01 |
 | TC-02 | Hero section badges and CTA buttons present | FR-01 |
-| TC-03 | Simple flow — all four steps present | FR-01 |
+| TC-03 | Simple flow   all four steps present | FR-01 |
 | TC-04 | Navigation from Home to About works | FR-04 |
 | TC-05 | Navigation from Home to Contact works | FR-04 |
 | TC-06 | Navigation bar present on all three pages | FR-04 |

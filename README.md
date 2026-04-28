@@ -1,4 +1,4 @@
-# TaskForge — Student Automation Assistant
+# TaskForge   Student Automation Assistant
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
@@ -6,7 +6,7 @@
 
 ## Overview
 
-TaskForge is a personal automation assistant designed for busy students and builders who manage school, work, and daily life. It helps organize tasks automatically by connecting to a user's email and calendar — but the user always stays in control. Risky actions require explicit approval, and every action is recorded in an audit log for transparency and trust.
+TaskForge is a personal automation assistant designed for busy students and builders who manage school, work, and daily life. It helps organize tasks automatically by connecting to a user's email and calendar   but the user always stays in control. Risky actions require explicit approval, and every action is recorded in an audit log for transparency and trust.
 
 This repository contains the project website and all supporting documentation developed throughout the Software Engineering Methods course.
 
@@ -60,7 +60,7 @@ The project site is hosted at: `https://your-username.github.io/taskforge`
 
 ### Prerequisites
 - A modern web browser (Chrome, Firefox, Safari, Edge)
-- No installation required — this is a static website
+- No installation required   this is a static website
 
 ### Running Locally
 
@@ -106,11 +106,11 @@ All project documentation is in the [`/docs`](./docs) folder:
 
 > **How does CI/CD improve software quality and team productivity compared to traditional manual deployment processes?**
 >
-> CI/CD dramatically improves both software quality and team productivity by automating the repetitive, error-prone steps that characterize traditional manual deployments. In a manual workflow, developers must remember to run tests, manually package builds, and carefully execute deployment steps — all of which introduce human error and inconsistency, especially under deadline pressure. CI/CD pipelines enforce a standardized process on every commit: code is automatically linted, tested, built, and deployed to staging or production without manual intervention. This means bugs are caught immediately at the source rather than discovered late in a release cycle, reducing the cost of fixes. Teams also benefit from faster feedback loops — a developer knows within minutes whether their changes broke anything, rather than waiting for a scheduled integration window. The result is more frequent, confident releases, less time spent on coordination overhead, and a culture where shipping small incremental improvements becomes the norm rather than a high-stakes event.
+> CI/CD dramatically improves both software quality and team productivity by automating the repetitive, error-prone steps that characterize traditional manual deployments. In a manual workflow, developers must remember to run tests, manually package builds, and carefully execute deployment steps   all of which introduce human error and inconsistency, especially under deadline pressure. CI/CD pipelines enforce a standardized process on every commit: code is automatically linted, tested, built, and deployed to staging or production without manual intervention. This means bugs are caught immediately at the source rather than discovered late in a release cycle, reducing the cost of fixes. Teams also benefit from faster feedback loops   a developer knows within minutes whether their changes broke anything, rather than waiting for a scheduled integration window. The result is more frequent, confident releases, less time spent on coordination overhead, and a culture where shipping small incremental improvements becomes the norm rather than a high-stakes event.
 
 ## Author
 
-**Ritchie Jara** — Software Engineering Methods, 2026
+**Ritchie Jara**   Software Engineering Methods, 2026
 
 ## License
 

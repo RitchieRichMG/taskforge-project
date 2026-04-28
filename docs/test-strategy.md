@@ -1,6 +1,6 @@
 # Test Strategy
 
-**Project:** TaskForge — Student Automation Assistant  
+**Project:** TaskForge   Student Automation Assistant  
 **Author:** Ritchie Jara  
 **Version:** 1.0  
 **Date:** April 28, 2026
@@ -9,13 +9,13 @@
 
 ## 1. Purpose
 
-This document describes the overall approach to testing for the TaskForge project. It defines what will be tested, how it will be tested, which tools will be used, and how testing fits into the CI/CD pipeline. The goal is to ensure that every page of the TaskForge website functions correctly, meets quality standards, and is accessible to all users — and that these properties are verified automatically on every code change.
+This document describes the overall approach to testing for the TaskForge project. It defines what will be tested, how it will be tested, which tools will be used, and how testing fits into the CI/CD pipeline. The goal is to ensure that every page of the TaskForge website functions correctly, meets quality standards, and is accessible to all users   and that these properties are verified automatically on every code change.
 
 ---
 
 ## 2. Scope
 
-### In Scope (Current Phase — Static Website)
+### In Scope (Current Phase   Static Website)
 
 - All three HTML pages: `index.html`, `about.html`, `contact.html`
 - The shared stylesheet: `style.css`
@@ -25,7 +25,7 @@ This document describes the overall approach to testing for the TaskForge projec
 - CSS standards compliance
 - Basic accessibility requirements
 
-### Out of Scope (Future Phase — Backend Integrations)
+### Out of Scope (Future Phase   Backend Integrations)
 
 - Email parsing logic
 - Calendar event creation
@@ -43,8 +43,8 @@ This document describes the overall approach to testing for the TaskForge projec
 Static analysis tools inspect the source code without running the application. They catch errors in markup, styling, and structure before any browser even opens the file.
 
 **Tools:**
-- **HTMLHint** — validates HTML syntax, checks for missing attributes, duplicate IDs, and structural issues
-- **Stylelint** — validates CSS syntax, checks for duplicate properties, invalid values, and style consistency
+- **HTMLHint**   validates HTML syntax, checks for missing attributes, duplicate IDs, and structural issues
+- **Stylelint**   validates CSS syntax, checks for duplicate properties, invalid values, and style consistency
 
 **When it runs:** On every `git push`, as the first step in the CI pipeline (Stage 4 in the CI/CD workflow).
 
@@ -56,7 +56,7 @@ Static analysis tools inspect the source code without running the application. T
 
 Functional tests simulate a real user opening pages in a browser, clicking links, and verifying that the correct content appears. These tests confirm the site works as intended, not just that the code is valid.
 
-**Tool:** **Playwright** — a headless browser testing framework that opens the site in a real Chromium, Firefox, or WebKit engine
+**Tool:** **Playwright**   a headless browser testing framework that opens the site in a real Chromium, Firefox, or WebKit engine
 
 **When it runs:** On every `git push`, as Stage 3 in the CI/CD pipeline, after the build step and before deployment.
 
@@ -68,7 +68,7 @@ Functional tests simulate a real user opening pages in a browser, clicking links
 
 Accessibility tests check that the site can be used by people relying on screen readers, keyboard navigation, or other assistive technologies. They also verify that color contrast meets WCAG 2.1 Level AA standards.
 
-**Tool:** **axe-core** (integrated with Playwright) — runs automated accessibility checks against each page
+**Tool:** **axe-core** (integrated with Playwright)   runs automated accessibility checks against each page
 
 **When it runs:** As part of the functional test suite.
 

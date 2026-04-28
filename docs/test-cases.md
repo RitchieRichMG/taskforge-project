@@ -1,6 +1,6 @@
 # Test Cases
 
-**Project:** TaskForge — Student Automation Assistant  
+**Project:** TaskForge   Student Automation Assistant  
 **Author:** Ritchie Jara  
 **Version:** 1.0  
 **Date:** April 28, 2026
@@ -94,7 +94,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-04: Navigation — Home to About
+## TC-04: Navigation   Home to About
 
 | Field | Detail |
 |---|---|
@@ -119,7 +119,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-05: Navigation — Home to Contact
+## TC-05: Navigation   Home to Contact
 
 | Field | Detail |
 |---|---|
@@ -144,7 +144,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-06: Navigation — All Pages Have Nav Bar
+## TC-06: Navigation   All Pages Have Nav Bar
 
 | Field | Detail |
 |---|---|
@@ -157,9 +157,9 @@ Test cases are organized by page and feature area.
 **Preconditions:** All three pages are accessible.
 
 **Steps:**
-1. Open `index.html` — confirm navigation bar is present with three links
-2. Open `about.html` — confirm navigation bar is present with three links
-3. Open `contact.html` — confirm navigation bar is present with three links
+1. Open `index.html`   confirm navigation bar is present with three links
+2. Open `about.html`   confirm navigation bar is present with three links
+3. Open `contact.html`   confirm navigation bar is present with three links
 
 **Expected Result:**
 - Each page has a nav bar containing links labeled "Home", "About", and "Contact"
@@ -169,7 +169,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-07: About Page — Architecture Table
+## TC-07: About Page   Architecture Table
 
 | Field | Detail |
 |---|---|
@@ -195,7 +195,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-08: About Page — Risks and Mitigations Sections
+## TC-08: About Page   Risks and Mitigations Sections
 
 | Field | Detail |
 |---|---|
@@ -221,7 +221,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-09: Contact Page — Form Fields Present
+## TC-09: Contact Page   Form Fields Present
 
 | Field | Detail |
 |---|---|
@@ -252,7 +252,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-10: Contact Page — Demo Note Visible
+## TC-10: Contact Page   Demo Note Visible
 
 | Field | Detail |
 |---|---|
@@ -275,7 +275,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-11: HTML Validation — All Pages
+## TC-11: HTML Validation   All Pages
 
 | Field | Detail |
 |---|---|
@@ -321,7 +321,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-13: Accessibility — No Critical Violations
+## TC-13: Accessibility   No Critical Violations
 
 | Field | Detail |
 |---|---|
@@ -345,7 +345,7 @@ Test cases are organized by page and feature area.
 
 ---
 
-## TC-14: Mobile Responsiveness — No Horizontal Scroll
+## TC-14: Mobile Responsiveness   No Horizontal Scroll
 
 | Field | Detail |
 |---|---|

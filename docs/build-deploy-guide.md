@@ -1,6 +1,6 @@
 # Build and Deploy Guide
 
-**Project:** TaskForge — Student Automation Assistant  
+**Project:** TaskForge   Student Automation Assistant  
 **Author:** Ritchie Jara  
 **Version:** 1.0  
 **Date:** April 28, 2026
@@ -50,9 +50,9 @@ npm install
 ```
 
 This installs the validation and testing tools defined in `package.json`:
-- `htmlhint` — HTML validator
-- `stylelint` — CSS linter
-- `playwright` — headless browser testing
+- `htmlhint`   HTML validator
+- `stylelint`   CSS linter
+- `playwright`   headless browser testing
 
 ---
 
@@ -60,7 +60,7 @@ This installs the validation and testing tools defined in `package.json`:
 
 Since TaskForge is a static site, you have two options:
 
-### Option A — Open directly (simplest)
+### Option A   Open directly (simplest)
 
 ```bash
 open index.html
@@ -68,7 +68,7 @@ open index.html
 
 Or simply double-click `index.html` in your file explorer. The site will open using the `file://` protocol.
 
-### Option B — Local development server (recommended)
+### Option B   Local development server (recommended)
 
 A local server avoids potential issues with browser restrictions on the `file://` protocol:
 
@@ -189,7 +189,7 @@ After deploying, confirm the live site is working:
 
 If a bad change is deployed to production:
 
-### Option A — Revert via Git
+### Option A   Revert via Git
 
 ```bash
 git revert HEAD
@@ -198,7 +198,7 @@ git push origin main
 
 This creates a new commit that undoes the last change and triggers a redeployment.
 
-### Option B — Reset to a specific commit
+### Option B   Reset to a specific commit
 
 ```bash
 git log                          # find the commit hash you want to go back to

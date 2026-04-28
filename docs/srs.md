@@ -1,6 +1,6 @@
 # Software Requirements Specification (SRS)
 
-**Project:** TaskForge — Student Automation Assistant  
+**Project:** TaskForge   Student Automation Assistant  
 **Author:** Ritchie Jara  
 **Version:** 1.0  
 **Date:** April 28, 2026  
@@ -16,7 +16,7 @@ This document defines the functional and non-functional requirements for TaskFor
 
 ### 1.2 Project Scope
 
-TaskForge is a web application that connects to a student's email and calendar accounts and suggests helpful automation actions — such as creating calendar events from emails or turning messages into reminders. The system never performs risky actions without explicit user approval, and every action is logged for transparency.
+TaskForge is a web application that connects to a student's email and calendar accounts and suggests helpful automation actions   such as creating calendar events from emails or turning messages into reminders. The system never performs risky actions without explicit user approval, and every action is logged for transparency.
 
 The current deliverable is a static website (HTML/CSS) that demonstrates the project concept, UI layout, and system architecture. A fully functional backend with live email/calendar integrations is planned for a future phase.
 
@@ -30,7 +30,7 @@ The current deliverable is a static website (HTML/CSS) that demonstrates the pro
 
 | Term | Definition |
 |---|---|
-| CI/CD | Continuous Integration / Continuous Deployment — automated build, test, and deploy pipeline |
+| CI/CD | Continuous Integration / Continuous Deployment   automated build, test, and deploy pipeline |
 | Audit Log | A permanent record of every action taken by the system |
 | Suggestion | A proposed action shown to the user before anything happens |
 | Approval | An explicit user click confirming a risky or irreversible action |
@@ -56,7 +56,7 @@ TaskForge is a standalone web application. In its full form it integrates with t
 
 | User Class | Description |
 |---|---|
-| Student User | Primary user — connects accounts and reviews task suggestions |
+| Student User | Primary user   connects accounts and reviews task suggestions |
 | Site Visitor | Views the project website to understand what TaskForge does |
 | Developer | Maintains and extends the codebase |
 | Course Instructor | Evaluates documentation and project deliverables |
@@ -107,7 +107,7 @@ TaskForge is a standalone web application. In its full form it integrates with t
 **Description:** The system shall display a Contact page (`contact.html`) with a feedback form containing name, email, and message fields.
 
 **Priority:** Medium  
-**Status:** Implemented (mockup — form does not submit to a backend in current phase)
+**Status:** Implemented (mockup   form does not submit to a backend in current phase)
 
 **Acceptance Criteria:**
 - Form renders with `name`, `email`, and `message` input fields
@@ -181,7 +181,7 @@ Background workers must implement idempotent task execution using unique task ID
 
 ## 5. Constraints
 
-- Current phase is limited to static HTML/CSS — no JavaScript frameworks or backend
+- Current phase is limited to static HTML/CSS   no JavaScript frameworks or backend
 - Hosting is GitHub Pages (free tier), which only supports static files
 - No real email or calendar integrations in the current phase
 - All development is done by a single developer
